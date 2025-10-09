@@ -1,13 +1,16 @@
-texto = input("Digite um texto: ")
+texto = input("Digite um texto codificado: ")
 
-def codificar(texto):
+def decodificar(texto):
     resultado = ""
     for char in texto:
         if char.isalpha():
-            novo_char = chr(ord(char) - 2)
+            if char.islower():
+                novo_char = chr((ord(char) - ord('a') - 2) % 26 + ord('a'))
+            else:
+                novo_char = chr((ord(char) - ord('A') - 2) % 26 + ord('A'))
             resultado += novo_char
         else:
             resultado += char
     print(resultado)
 
-codificar(texto)
+decodificar(texto)
