@@ -5,8 +5,8 @@ if numero == 0:
 elif numero % 2 == 0 and numero > 0:
     print ("positivo e par")
 elif numero % 2 != 0 and numero > 0:
-    print ("positivo e ímpar")
+    print ("positivo e impar")
 elif numero % 2 == 0 and numero < 0:
     print ("negativo e par")
 elif numero % 2 != 0 and numero < 0:
-    print ("negativo e ímpar")
+    print ("negativo e impar")
