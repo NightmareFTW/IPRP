@@ -1,0 +1,24 @@
+import turtle
+
+turtle.bgcolor("black")
+
+#turtle.shape("turtle")
+#turtle.shape("circle")
+#turtle.shape("square")
+#turtle.shape("triangle")
+turtle.shape("arrow")
+#turtle.shape("classic")
+
+turtle.color("red")
+turtle.circle(50)
+turtle.penup()
+turtle.setposition(100, 0)
+turtle.pendown()
+turtle.color("blue")
+turtle.circle(50)
+turtle.penup()
+turtle.setposition(-100, 0)
+turtle.pendown()
+turtle.color("green")
+turtle.circle(50)
+turtle.done()

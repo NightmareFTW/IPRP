@@ -1,37 +1,34 @@
 import turtle
 
-#Rosto
+# Rosto
+turtle.penup()
+turtle.setposition(0, -100)
+turtle.pendown()
+turtle.color("black")
 turtle.circle(100)
 
-#Olho esquerdo
-a = 0
+# Olho esquerdo
 turtle.penup()
-turtle.setposition(-30, 120)
+turtle.setposition(-35, 35)
 turtle.pendown()
-turtle.color("black")
+turtle.begin_fill()
 turtle.circle(10)
-for i in range(0, 10):
-    turtle.circle(a)
-    a += 0.5
-turtle.penup()
+turtle.end_fill()
 
-#Olho direito
-turtle.setposition(30, 120)
+# Olho direito
+turtle.penup()
+turtle.setposition(35, 35)
 turtle.pendown()
-turtle.color("black")
+turtle.begin_fill()
 turtle.circle(10)
-for i in range(0, 10):
-    turtle.circle(a)
-    a -= 0.5
-turtle.penup()
+turtle.end_fill()
 
-#Boca
-turtle.setposition(-40, 70)
-turtle.pendown()
-turtle.color("black")
-turtle.right(90)
-turtle.circle(40, 180)
+# Boca (meia circunferência)
 turtle.penup()
+turtle.setposition(-40, -20)
+turtle.setheading(-60)
+turtle.pendown()
+turtle.circle(40, 120)
 
 turtle.hideturtle()
 turtle.done()
