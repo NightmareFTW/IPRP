@@ -14,9 +14,3 @@ def monte_carlo_prob_odd(n=1_000_000, seed=42):
 p = monte_carlo_prob_odd(200_000)
 print(f"Estimativa Monte Carlo: {p:.4f}")
 print("Valor exato: 0.5000")
-
-
-
-
-
-#exercicio 15 e 17

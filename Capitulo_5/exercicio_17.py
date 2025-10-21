@@ -25,8 +25,9 @@ triangulo_invertido(n)
 
 def triangulo_alinhado_direita(n):
     for i in range(1, n + 1):
-        print(' ' * (n - i) * 2, end='')
-        for j in range(1, i + 1):
+        for k in range(n - i):
+            print(" ", end=' ')
+        for j in range(i, 0, -1):
             print(j, end=' ')
         print()
 
