@@ -1,12 +1,11 @@
-numero = int(input())
+#Jorge Diogo Pessoa Borges - 2025128398
 
-if numero == 0:
-    print ("nulo")
-elif numero % 2 == 0 and numero > 0:
-    print ("positivo e par")
-elif numero % 2 != 0 and numero > 0:
-    print ("positivo e impar")
-elif numero % 2 == 0 and numero < 0:
-    print ("negativo e par")
-elif numero % 2 != 0 and numero < 0:
-    print ("negativo e impar")
+# palíndromo com 5 dígitos
+
+s = input().strip()  # ler texto
+
+# verificar se tem exatamente 5 dígitos e se é igual ao inverso
+if len(s) == 5 and s.isdigit() and s == s[::-1]:
+    print("True")  # é palíndromo
+else:
+    print("False")  # não é palíndromo
