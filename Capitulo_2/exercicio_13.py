@@ -10,4 +10,5 @@ turtle.circle(100, 180)
 turtle.setheading(-90)
 turtle.circle(100, -180)
 
+turtle.hideturtle()
 turtle.done()

@@ -1,3 +1,13 @@
-#   TPC
-# 2.17
-# 3.13
+'''
+T.P.C -
+Capítulo  - Exercício 
+
+Notas:
+
+
+
+
+'''
+
+# TEST CODE:
+
