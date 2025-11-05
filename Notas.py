@@ -1,7 +1,7 @@
 '''
 T.P.C -
 Capítulo 5 - Exercício 15, 18, 19
-Capitulo 6 - Exercício 7 ao 16 (Hard 17)
+Capitulo 6 - Exercício 11 ao 16 (Hard 17)
 
 Notas:
 Capítulo 2 - Exercício 18 (Yin-Yang com Turtle, googled solution)
