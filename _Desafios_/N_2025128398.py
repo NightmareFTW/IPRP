@@ -1,4 +1,4 @@
-#Jorge Diogo Pessoa Borges - 2025128398
+# Jorge Diogo Pessoa Borges - 2025128398
 
 numero = int(input())
 print("")

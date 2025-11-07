@@ -1,4 +1,4 @@
-#Jorge Diogo Pessoa Borges - 2025128398
+# Jorge Diogo Pessoa Borges - 2025128398
 
 cad = input( "\n")
 
