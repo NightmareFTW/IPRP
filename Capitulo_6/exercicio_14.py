@@ -1,11 +1,3 @@
-'''Escreva uma função que recebe um dicionário, em que cada elemento
-é formado pela chave, o número do BI de uma pessoa, e o valor contém
-informação sobre o sexo, idade, altura e peso, e devolve um novo dicionário
-com os rácios de metabolismo basal dessas pessoas. Tenha em conta que o
-rácio de metabolismo basal é dado por: 66 + (6.3 * peso) + (12.9 * altura)
-- (6.8 * idade) no caso de ser homem, e 65.5 + (4.3 * peso) + (4.7 * altura)
-- (4.7 * idade) no caso de ser mulher.'''
-
 def calcula_metabolismo_basal(pessoas: dict) -> dict:
     metabolismo_basal = {}
     for bi, info in pessoas.items():
