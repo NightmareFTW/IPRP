@@ -24,9 +24,10 @@ def triangulo(lado, fill):
     if fill:
         t.begin_fill()
 
-    # 👉 TODO: completa aqui o desenho de um triângulo.
-    # Pensa: 3 lados, todos com o mesmo comprimento.
-    # Podes usar forward(...) e left(...) com um ângulo fixo (ex.: 120 se for equilátero)
+    # Desenho de um triângulo equilátero com 3 lados
+    for _ in range(3):
+        t.forward(lado)
+        t.left(120)
 
     if fill:
         t.end_fill()
