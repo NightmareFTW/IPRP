@@ -45,7 +45,17 @@ triangulo(LADO, True)
 
 
 # 👉 Triângulos brancos
-# TODO: escolhe duas outras direcções (ex.: 0 e 180, ou 45 e 225)
-# e desenha triângulos com fill=False
+# Desenha dois triângulos brancos nas direcções 0 e 180
+t.penup()
+t.goto(0, 0)
+t.pendown()
+t.setheading(0)       # 0 graus = para a direita
+triangulo(LADO, False)
+
+t.penup()
+t.goto(0, 0)
+t.pendown()
+t.setheading(180)     # 180 graus = para a esquerda
+triangulo(LADO, False)
 
 turtle.done()
