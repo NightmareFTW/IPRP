@@ -41,7 +41,9 @@ t.setheading(90)      # 90 graus = para cima
 triangulo(LADO, True)
 
 # 👉 Triângulo preto 2 (oposto ao anterior)
-# TODO: roda 180 graus e desenha outro triangulo preenchido
+# roda 180 graus e desenha outro triangulo preenchido
+t.left(180)
+triangulo(LADO, True)
 
 
 # 👉 Triângulos brancos
