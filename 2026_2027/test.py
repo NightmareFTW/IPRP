@@ -1,3 +1,4 @@
+'''
 print('Qual a sua altura (em metros)')
 altura = float(input())
 while altura <= 0:
@@ -10,3 +11,6 @@ if sexo == 0:
 else:
     peso_ideal = (62.1 * altura) - 44.7
 print('O seu peso ideal é', peso_ideal)
+'''
+
+
