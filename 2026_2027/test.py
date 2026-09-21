@@ -13,4 +13,3 @@ else:
 print('O seu peso ideal é', peso_ideal)
 '''
 
-
