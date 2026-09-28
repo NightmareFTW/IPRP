@@ -5,8 +5,7 @@ T.P.C -
 14, 23 Ficha Pensamento Computacional
 
 
-17, 18, 19, 20, 21,
- 25 
+17, 18, 19, 20, 21, 25 
 
 Notas:
 
