@@ -1,4 +1,4 @@
-# Primeira versão
+# [Número de Neper] Primeira versão
 import math
 
 i = int(input('Introduza um valor para i: '))
@@ -9,4 +9,5 @@ for j in range(i + 1):
 
 print(e)
 
-# Segunda versão usando precisão como critério de paragem
+# [Número de Neper] Segunda versão usando precisão como critério de paragem
+import math
