@@ -1,13 +1,3 @@
-'''
-Escreva um programa que calcula um valor aproximado de e usando o número
-de parcelas como parâmetro. Note que não precisa de recalcular o factorial
-em cada iteração: cada termo obtém-se do anterior.
-Escreva depois uma segunda versão que usa a precisão como critério de
-paragem, isto é, que termina quando a última parcela somada for inferior
-a um dado ε. Qual das duas versões precisa de um ciclo while? Quantas
-parcelas são necessárias para e = 10−10?
-'''
-
 # [Número de Neper] Primeira versão
 import math
 
@@ -22,7 +12,7 @@ print(e)
 # [Número de Neper] Segunda versão usando precisão como critério de paragem
 import math
 
-epsilon = float(input('Introduza o valor de ε: '))
+epsilon = float(input('Introduza o valor de epsilon: '))
 e = 0
 termo = 1
 i = 0
