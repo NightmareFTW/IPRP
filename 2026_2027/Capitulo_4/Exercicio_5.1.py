@@ -1,11 +1,18 @@
 # Chama a função do exercicio 4.1 [nome causa problemas ao importar]
-'''
-from Capitulo_4 import Exercicio_4.1
+#
+
+
+def tabuada()
+n = int(input('Introduza um inteiro entre 1 e 10: '))
+for i in range(1, 11):
+    print(f'{n} x {i} = {n * i}')
+
 for n in range(1, 11):
-    Exercicio_4.1(n)
+    tabuada(n)
+    n += 1
     print('----------')
     print()
-'''
+
 
 # 2 ciclos encadeados
 
