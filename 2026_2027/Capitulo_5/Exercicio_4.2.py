@@ -30,13 +30,13 @@ def desenhar_bandeira(largura):
         turtle.right(90)
     turtle.end_fill()
 
-    # desenhar círculo amarelo
+    # desenhar círculo dourado
     turtle.penup()
     # localização do circulo
     turtle.goto(-largura / 2 + 2 * largura / 5, -largura / 2/3)
     turtle.pendown()
     
-    turtle.color("black", "yellow")
+    turtle.color("black", "gold")
     turtle.begin_fill()
     turtle.circle(altura / 4)
     turtle.end_fill()
