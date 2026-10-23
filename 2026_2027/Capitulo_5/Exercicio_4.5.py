@@ -17,7 +17,11 @@ def espirografo(raio_fixo, raio_circunferencia, distancia):
     turtle.pendown()
     turtle.speed(0)
 
-    for theta in range(0, 360 * 8):
+
+    # 360 * (raio_circunferencia / 10)    maybe?? needs testing
+    r = 360 * (raio_circunferencia / 10)
+
+    for theta in range(0, int(r)):
         t = theta * math.pi / 180
         x = (raio_fixo - raio_circunferencia) * math.cos(t) + distancia * math.cos(t * (raio_fixo - raio_circunferencia) / raio_circunferencia)
         y = (raio_fixo - raio_circunferencia) * math.sin(t) - distancia * math.sin(t * (raio_fixo - raio_circunferencia) / raio_circunferencia)
