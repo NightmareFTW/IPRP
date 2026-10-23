@@ -15,7 +15,8 @@ def flor(t, n_petalas, raio, angulo):
     for dummy in range(n_petalas):
         petala(t, raio, angulo)
         t.left(360 / n_petalas)
-
+        
 petala(t, raio, angulo)
-flor(t, 6, raio, angulo)
+flor(t, 8, raio, angulo)
+turtle.hideturtle()
 turtle.done()

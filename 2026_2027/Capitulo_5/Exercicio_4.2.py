@@ -8,7 +8,7 @@ def desenhar_bandeira(largura):
     turtle.pendown()
 
     # desenhar retângulo verde
-    turtle.color("green")
+    turtle.color("black", "green")
     turtle.begin_fill()
     for dummy in range(2):
         turtle.forward(2 * largura / 5)
@@ -21,7 +21,7 @@ def desenhar_bandeira(largura):
     turtle.penup()
     turtle.goto(-largura/2 + 2 * largura / 5, altura/2)
     turtle.pendown()
-    turtle.color("red")
+    turtle.color("black", "red")
     turtle.begin_fill()
     for dummy in range(2):
         turtle.forward(3 * largura / 5)
@@ -36,7 +36,7 @@ def desenhar_bandeira(largura):
     turtle.goto(-largura / 2 + 2 * largura / 5, -largura / 2/3)
     turtle.pendown()
     
-    turtle.color("yellow")
+    turtle.color("black", "yellow")
     turtle.begin_fill()
     turtle.circle(altura / 4)
     turtle.end_fill()
