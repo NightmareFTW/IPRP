@@ -8,11 +8,13 @@ Ficha 5 - Turtle
 
 Ficha 6 - Estruturas de Dados
 [DONE]
-1.1, 1.2, 2.1, 2.2, 3.1, 
+1.1, 1.2, 2.1, 2.2, 3.1, 3.3
+4.1, 4.3, 4.4, 5.2, 5.3, 6.1, 6.2
+
 
 _______________________
-3.3
 
+Ficha 6 - Estruturas de Dados
 
 
 
