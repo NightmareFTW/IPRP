@@ -15,7 +15,7 @@ Ficha 6 - Estruturas de Dados
 _______________________
 
 Ficha 6 - Estruturas de Dados
-
+3, 6, 9, 14
 
 
 
@@ -31,3 +31,7 @@ password SEB [sair]: IPRP2026
 
 # TEST CODE:
 
+'''
+
+
+'''
