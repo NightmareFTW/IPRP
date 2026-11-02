@@ -1,0 +1,3 @@
+Temperatura 21.5 graus as 8 horas
+Vento 12 km/h
+Pressao 1013 hPa e humidade 78 por cento
