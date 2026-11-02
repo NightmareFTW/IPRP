@@ -1,5 +1,304 @@
-TESTE
-Teste
-test 
-this is a test, only one, unless....
-one, two, two, three, four?
+Ficheiros
+Ficha de Exercícios
+Nuno Lourenço
+1
+1 Introdução
+Até agora, tudo o que os nossos programas calculavam desaparecia no mo-
+mento em que o programa terminava. Os ficheiros são o mecanismo que
+permite dar persistência à informação: guardá-la em memória secundária,
+para a poder consultar, alterar e partilhar mais tarde, eventualmente com
+outros programas.
+Esta ficha percorre esse território, do mais simples ao mais exigente: co-
+meça pela escrita e leitura de ficheiros de texto, passa pelo processamento
+do seu conteúdo, pela organização da informação em registos, pelo uso de
+formatos normalizados como o CSV, e termina com um conjunto de desafios
+que exigem juntar tudo o que aprendeu.
+Convenções
+•Todos os ficheiros de dados usados nesta ficha são dados no próprio
+enunciado. Sempre que um exercício precisa de um ficheiro, comece
+por o criar com um editor de texto (ou com um pequeno programa) na
+directoria onde está a trabalhar. Não precisa de descarregar nada.
+•Abra sempre os ficheiros com a construção with, que garante o fecho
+do ficheiro mesmo que ocorra um erro:
+with open(’dados.txt’, ’r’, encoding=’utf -8’) as
+f:
+...
+•Nos ficheiros com acentuação use sempre encoding=’utf-8’, na leitura
+e na escrita.
+•Os modos de abertura mais usados são ’r’ (ler), ’w’ (escrever, apa-
+gando o que lá estava), ’a’ (acrescentar no fim) e ’x’ (criar, dando
+erro se já existir).
+•O grau de dificuldade de cada exercício está assinalado: MF muito
+fácil, F fácil, M médio, D difícil, MD muito difícil. Alguns exer-
+cícios indicam ainda o módulo sugerido.
+2
+2 Primeiros passos: escrever e ler
+Exercício 1 MF
+Desenvolva um programa que crie um ficheiro primeiro.txt com o se-
+guinte conteúdo: Acabei de criar o meu primeiro ficheiro em Python. Depois
+de criado, use um editor de texto para ver o que foi guardado. Pode escolher
+se, e como, divide o texto em linhas.
+Exercício 2 MF
+Desenvolva um programa que leia o ficheiro primeiro.txt e mostre o
+seu conteúdo no ecrã de duas maneiras distintas: primeiro de uma só vez, e
+depois linha a linha, precedendo cada linha do respectivo número.
+Exercício 3 F
+Desenvolva um programa que acrescente uma nova linha ao ficheiro primeiro.txt
+contendo a data de hoje, sem criar um novo ficheiro e sem destruir o
+que lá estava.
+Exercício 4 F
+Desenvolva um programa que mostre uma sequência de caracteres, em
+número pré-definido, presentes num ficheiro a partir de uma dada posição de
+referência. Por exemplo, com o ficheiro primeiro.txt criado anteriormente,
+pedir 10 caracteres a partir da posição 7 deve produzir de criar o.
+Exercício 5 F
+Escreva um programa que, dado o nome de um ficheiro de texto, conte
+e mostre o número de linhas, de palavras e de caracteres que ele contém
+(uma versão simplificada do comando wc do Unix). Teste com o ficheiro
+texto.txt:
+A programação é uma arte antiga.
+Programar é resolver problemas com clareza.
+Um ficheiro guarda informação de forma persistente.
+Para este ficheiro deve obter 3 linhas, 19 palavras e 129 caracteres (contando
+os caracteres de mudança de linha).
+Exercício 6 F
+Escreva um programa que crie um ficheiro numeros.txt com os números
+inteiros de 1 a 100, um por linha. Em seguida, num segundo programa, leia
+3
+esse ficheiro e calcule a soma de todos os valores nele contidos. O resultado
+deve ser 5050.
+Exercício 7 F
+Escreva um programa que crie uma cópia de um ficheiro. Os nomes dos
+ficheiros origem e destino devem ser pedidos ao utilizador e, de seguida, deve
+ser chamada uma função que faça a cópia. Os nomes dos ficheiros deverão
+ser argumentos dessa função.
+3 Processamento de texto
+Exercício 8 F
+Escreva um programa que, dados o nome de um ficheiro e uma palavra,
+mostre todas as linhas do ficheiro que contêm essa palavra, precedidas do
+respectivo número de linha (uma versão simplificada do comando grep). O
+programa deve indicar também quantas linhas foram encontradas.
+Exercício 9 M
+Desenvolva um programa que permita identificar se um ficheiro contém
+números. O resultado do programa deve ser a lista dos números existentes
+no ficheiro. Teste com o ficheiro medidas.txt:
+Temperatura 21.5 graus as 8 horas
+Vento 12 km/h
+Pressao 1013 hPa e humidade 78 por cento
+O resultado deverá ser [21.5, 8.0, 12.0, 1013.0, 78.0].
+Exercício 10 M
+Escreva um programa que leia um ficheiro de texto e produza um novo
+ficheiro com o mesmo conteúdo, mas com cada linha precedida do seu número,
+alinhado à direita numa largura de 4 caracteres. O ficheiro original não pode
+ser alterado.
+Exercício 11 M
+Desenvolva um programa que substitua, num ficheiro de texto, todas as
+ocorrências de uma palavra por outra, escrevendo o resultado num novo fi-
+cheiro. A palavra a procurar, a palavra de substituição e os nomes dos
+4
+ficheiros devem ser argumentos de uma função. Indique no fim quantas subs-
+tituições foram feitas.
+Exercício 12 M
+Escreva um programa que produza um novo ficheiro com as linhas do
+original por ordem inversa: a última linha passa a primeira, e assim suces-
+sivamente. Apresente duas soluções: uma que carrega todas as linhas para
+memória e outra que não o faz. Compare-as e indique em que situações cada
+uma é preferível.
+Exercício 13 M Módulo matplotlib
+Desenvolva um programa que analise a frequência dos caracteres que exis-
+tem num ficheiro, construindo um dicionário que associa a cada caracter
+o número de vezes que ocorre. Ignore os espaços e os caracteres de mu-
+dança de linha, e não distinga maiúsculas de minúsculas. A informação deve
+ser mostrada visualmente: pode fazer um diagrama de barras com o mó-
+dulo matplotlib ou, em alternativa, um diagrama de barras em modo texto
+usando o caracter *.
+Exercício 14 M
+Escreva um programa que determine as dez palavras mais frequentes de
+um ficheiro de texto. Devem ser ignoradas as diferenças entre maiúsculas
+e minúsculas e a pontuação (. , ; : ! ? e aspas). O resultado deve
+ser apresentado por ordem decrescente de frequência, uma palavra por linha,
+com a respectiva contagem.
+4 Registos, dicionários e ficheiros
+Exercício 15 M
+Admita que tem um ficheiro inteiros.txt onde estão guardados números
+inteiros. Não sabe quantos existem por linha, nem quantos existem no total,
+e sabe que podem existir números repetidos espalhados pelo ficheiro:
+3 7 3 9
+12 7 3
+9 9 12 4
+Pretende-se um programa que leia o conteúdo do ficheiro e crie um dicionário
+em que as chaves são os números e os valores o número de vezes em que cada
+5
+um aparece. Para o ficheiro acima deve obter {3: 3, 7: 2, 9: 3, 12:
+2, 4: 1}.
+Exercício 16 M
+Um ficheiro vendas.txt guarda informação sobre vendas já efectuadas.
+Cada linha corresponde a uma transacção e contém, separados por ;, o nú-
+mero da transacção, o nome da empresa, o número de contribuinte, a data e
+o valor:
+100; Vendas&Vendas ;987654321;06/10/2008;100.20
+101; Papelaria Central ;501234567;07/10/2008;45.90
+102; Café Aurora ;502345678;07/10/2008;12.75
+103; Vendas&Vendas ;987654321;09/10/2008;230.00
+Escreva um programa que leia o ficheiro e mostre: o número de transacções,
+o valor total facturado, o valor médio por transacção e a transacção de maior
+valor. Para os dados acima deve obter 4 transacções, um total de 388.85
+euros, uma média de 97.21 euros e a transacção 103 como a maior.
+Exercício 17 M
+Usando o ficheiro vendas.txt descrito no exercício anterior (número da
+transacção, empresa, contribuinte, data e valor, separados por ;), escreva
+um programa que permita gerir vendas a dinheiro. O programa deve obter
+do utilizador os elementos de uma nova transacção, acrescentá-la ao ficheiro,
+e imprimir um documento com os elementos referidos e ainda o nome do
+funcionário que fez a venda. A listagem ilustra o pretendido para a impressão:
+Venda a Dinheiro No 104
+-----------------------
+Empresa: Livraria do Largo
+N.C.: 503456789
+Data: 11/10/2008
+Valor: 76.40 Euros
+Vendedor: Manuel Antunes
+Exercício 18 M
+Suponha que tem um ficheiro pessoas.txt com informação sobre dados
+pessoais. Em cada linha encontra o nome, o apelido, a idade, o código da
+profissão e o código do estado civil:
+Ernesto Costa 60 102 1
+Ana Paz 44 411 2
+6
+Carlos Ferreira 20 203 2
+Escreva um programa que leia este ficheiro e produza um novo, no qual o
+nome e o apelido foram substituídos pelas respectivas iniciais, a idade se
+manteve, e os códigos de profissão e de estado civil foram substituídos pelos
+nomes correspondentes:
+EC 60 Professor Casado
+AP 44 Advogado Solteiro
+CF 20 Estudante Solteiro
+A relação entre os códigos e os nomes deve estar guardada em dois dicionários
+definidos no seu programa (por exemplo, 102 corresponde a Professor e 1 a
+Casado). Pode definir as correspondências que entender.
+Exercício 19 M Módulo matplotlib
+Desenvolva um programa que analise as temperaturas médias de várias
+cidades portuguesas, guardadas no ficheiro temperaturas.txt, determine os
+valores máximo e mínimo, calcule a média nacional e mostre o gráfico do
+resultado. Cada linha representa os dados referentes a uma cidade:
+Braga 14.2
+Porto 15.1
+Coimbra 16.0
+Lisboa 17.4
+Évora 17.0
+Faro 18.3
+Deve obter Faro como máximo (18.3), Braga como mínimo (14.2) e uma
+média de 16.33.
+5 Aleatoriedade, CSV e visualização
+Exercício 20 M Módulo random Módulo turtle
+Desenvolva um programa que coloca, num ficheiro a criar, pares de nú-
+meros. Esses pares devem estar um por linha e ser gerados aleatoriamente.
+Admita que esses valores correspondem aos números (entre 1 e 6) de dois
+dados. Leia depois o ficheiro, interprete cada par como coordenadas num
+espaço 2D, e use o módulo turtle para desenhar a figura que resulta de unir
+7
+esses pontos, respeitando a ordem em que aparecem no ficheiro.
+Exercício 21 M Módulo matplotlib
+Comece por gerar um ficheiro com 1000 linhas, cada uma com dois núme-
+ros aleatórios entre 1 e 6 separados por um espaço (o resultado de lançar dois
+dados). Em seguida, desenvolva um programa que leia esse ficheiro e analise a
+frequência da soma dos dois valores. A informação deve ser apresentada em
+termos de percentagens e representada visualmente através de um diagrama
+de barras. Compare o resultado com as probabilidades teóricas: quantas
+vezes, em teoria, deve sair 7? E 2?
+Exercício 22 M Módulo csv
+O ficheiro alunos.csv guarda as classificações de uma turma. A primeira
+linha é o cabeçalho:
+numero ,nome ,teste1 ,teste2 ,projecto
+2024001 , Ana Peixoto ,14,16 ,18
+2024002 , Bruno Melo ,8,11,13
+2024003 , Carla Dias ,17,15,19
+2024004 , Diogo Nunes ,6,9,10
+Usando o módulo csv, escreva um programa que calcule a classificação final
+de cada aluno segundo a fórmula 0.3 ×teste1 + 0.3 ×teste2 + 0.4 ×projecto,
+mostre a pauta ordenada por classificação decrescente, e escreva num novo
+ficheiro aprovados.csv apenas os alunos com nota final igual ou superior a
+9.5. Verifique: a Carla Dias deve ter 17.2 e o Diogo Nunes 8.5.
+Exercício 23 D Módulo csv
+O ficheiro zoo.csv tem informação diversa sobre animais. Em cada linha
+encontra a descrição de um animal específico, com o nome na primeira posição
+e a sua classe na última:
+nome ,patas ,pelo ,voa ,aquatico ,classe
+gato ,4,sim ,nao ,nao ,mamifero
+truta ,0,nao ,nao ,sim ,peixe
+pardal ,2,nao ,sim ,nao ,ave
+morcego ,2,sim ,sim ,nao ,mamifero
+sardinha ,0,nao ,nao ,sim ,peixe
+aguia ,2,nao ,sim ,nao ,ave
+golfinho ,0,nao ,nao ,sim ,mamifero
+Leia o ficheiro e construa um dicionário em que as chaves são as classes e os
+valores a lista com os nomes dos animais dessa classe. Em seguida, mostre
+8
+para cada classe quantos animais existem e quantos deles voam.
+6 Aplicações
+Exercício 24 D
+Suponha que é dono de uma empresa e tem uma pequena base de dados
+com informação sobre os seus clientes, guardada no ficheiro clientes.txt,
+com o nome, o ano de nascimento, a morada e o número de telefone separados
+por ;:
+Ana Paz ;1968; Rua das Flores 12, Coimbra ;239123456
+Rui Melo ;1981; Av. Central 40, Braga ;253987654
+Sofia Dias ;1955; Praça Nova 3, Faro ;289112233
+Tem também o modelo de uma carta, no ficheiro modelo.txt, com marcas
+a substituir:
+Exmo(a). Sr(a). <NOME >
+<MORADA >
+Vimos por este meio convidá-lo(a) para a nossa festa de
+aniversário.
+Com os melhores cumprimentos ,
+A Direcção
+Desenvolva uma aplicação que leia o modelo da carta, determine quais os
+clientes nascidos antes de um dado ano, produza a carta personalizada para
+cada um deles e a guarde num ficheiro individual (por exemplo, carta_ana_paz.txt).
+Exercício 25 D
+Admita que tem uma pequena base de dados com informação sobre a
+sua biblioteca de músicas, guardada no ficheiro musicas.txt. Cada música
+tem como informação o intérprete, o título, o tipo de música, a duração em
+segundos e se está emprestada ou não:
+Amália Rodrigues;Barco Negro;fado ;198; nao
+Xutos e Pontapes;Contentores;rock ;225; sim
+Carlos Paredes;Verdes Anos;instrumental ;172; nao
+Dead Combo;Povo Que Cai Descalco;instrumental ;241; nao
+9
+Desenvolva uma aplicação, com um menu, que lhe permita: introduzir um
+novo título; marcar uma música como emprestada (ou devolvida); mostrar
+todas as músicas de um certo tipo; e mostrar a duração total da colecção no
+formato mm:ss. Todas as alterações devem ficar guardadas no ficheiro.
+Exercício 26 D
+Admita que tem um ficheiro enderecos.txt em que cada linha contém
+um endereço de Internet com o URL para a página pessoal de um utilizador,
+no formato habitual:
+http :// eden.dei.uc.pt/~ ernesto
+http :// eden.dei.uc.pt/~naml
+http :// eden.dei.uc.pt/~ jonata
+Note que a parte final é sempre o nome do utilizador precedido pelo til.
+Suponha também que definiu um dicionário onde a cada nome de utilizador
+faz corresponder uma lista com o nome completo e o endereço de correio
+electrónico:
+{’ernesto ’: [’Ernesto Costa ’, ’ernesto@dei.uc.pt ’],
+’naml ’: [’Nuno Lourenço’, ’naml@dei.uc.pt ’], ...}
+Escreva um programa que, dados o dicionário e o nome do ficheiro, faça a
+leitura deste último e, a partir dos dados obtidos, extraia o nome dos utiliza-
+dores, usando-o em conjunção com o dicionário para devolver uma lista com
+os nomes completos dos utilizadores presentes no ficheiro, ordenada alfabeti-
+camente. Utilizadores que não constem do dicionário devem ser assinalados.
+Exercício 27 D Módulo matplotlib
+Pretendemos saber se existe alguma relação entre o crescimento do pro-
+duto interno bruto (PIB) e o desemprego. Para isso temos dois ficheiros com
+essa informação, mas a informação cobre anos distintos nos dois ficheiros.
+O ficheiro pib.txt contém a taxa de crescimento anual:
+# Crescimento do PIB (valores ficcionados , em %)
+2015 1.8
+2016 2.0
+2017 3.5
+2018 2.8
+2019 2.7
+2020 -8.3
+2021 5.7
+2022 6.8
+10
