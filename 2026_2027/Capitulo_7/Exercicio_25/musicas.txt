@@ -1,0 +1,5 @@
+Amália Rodrigues;Barco Negro;fado ;198; nao
+Xutos e Pontapes;Contentores;rock ;225; sim
+Carlos Paredes;Verdes Anos;instrumental ;172; nao
+Dead Combo;Povo Que Cai Descalco;instrumental ;241; nao
+TEST;TEST;TEST;100;nao
