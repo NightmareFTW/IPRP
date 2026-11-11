@@ -33,6 +33,28 @@ password SEB [sair]: IPRP2026
 
 '''
 
+'''
+Notas Projecto:
+Modelo:
+P(palavra|contexto) ≈ n(contexto, palavra) / n(contexto)
+
+
+* O contexto são as últimas n palavras: com n = 1 obtemos o modelo
+de bigramas, com n = 2 o de trigramas, e assim sucessivamente.
+*  Cada ficheiro tem, no início e no fim,
+texto do Projeto Gutenberg (licença, créditos) que não faz parte do livro; o
+primeiro exercício trata disso.
+* random.seed(1)
+
+Organização
+
+- preparação e análise do texto
+- modelo de bigramas e geração de texto
+- modelos de n-gramas
+- temperatura e texto final
+
+'''
+
 # TEST CODE:
 
 '''
