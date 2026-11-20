@@ -12,22 +12,19 @@ Ficha 6 - Estruturas de Dados
 
 Ficha 7 - Ficheiros
 3, 6, 9, 14     [DONE]
-16, 22, 25, [DONE]
+16, 22, 25, 28  [DONE]
+
 _______________________
 
-Ficha 7 - Ficheiros
+Frequência 20/11/2026
 
- 28
-
-
-
-
+- Tudo menos ficheiros
 
 _______________________
 Notas:
 
 Mini-Teste 30/10/26 - Toda a matéria até turtle (excluindo a mesma). [DONE]
-Mini-Teste 13/11/26 - Toda a matéria até ficheiros (inclusive, mas excluindo turtle).
+Mini-Teste 13/11/26 - Toda a matéria até ficheiros (inclusive, mas excluindo turtle). [DONE]
 
 password SEB [sair]: IPRP2026
 
