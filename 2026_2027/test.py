@@ -61,31 +61,56 @@ como uma lista de sublistas de elementos de $S$ tal que:
 - As sublistas estão ordenadas entre si por ordem crescente dos seus primeiros elementos.
 
 Exemplo:
-print(particao([7, 3, -1, 4]))
+print(particao([7, 3, -1, 3, -1, 4]))
+print(particao([8, 7, 8, 7, 10, 6, 10, 7, 9, 10]))
+
+Resultado
+[[0], [1, 3], [2, 4], [5]]
+[[0, 2], [1, 3, 7], [4, 5, 6, 8, 9]]
+
+'''
+
+'''
+def particao(L):
+    D = {}
+    for i in range(len(L)):
+        D.setdefault(L[i], []).append(i)
+    return list(D.values())
+
+# -Alternativa-
+
+def particao(L):
+    D = {}
+    for i in range(len(L)):
+        D.setdefault(L[i], []).append(i)
+    return list(D.values())
+
+
+# Exemplos:
+print(particao([7, 3, -1, 3, -1, 4]))
 print(particao([8, 7, 8, 7, 10, 6, 10, 7, 9, 10]))
 
 '''
 
-def particao(L):
-    from collections import defaultdict
-    d = defaultdict(list)
-    for x in L:
-        d[x].append(x)
-    R = list(d.values())
-    for sub in R:
-        sub.sort()
-    R.sort(key=lambda x: x[0])
-    return R
-
-
-
-
-# Exemplos:
-print(particao([7, 3, -1, 4]))
-print(particao([8, 7, 8, 7, 10, 6, 10, 7, 9, 10]))
-
-
-
-
 
 # 5. 
+
+'''
+A funcao primos(n) enumera os primos 'n' numeros primos. Escolha em cada espaço a opção que faz a funcao funcionar correctamente.
+'''
+
+def primos(n):
+    P = list()
+    k = 2
+    while len(P) < n:
+        primo = True
+        for x in P:
+            if not (k % x):
+                primo = False
+                break
+        if primo:
+            P.append(k)
+        k += 1
+    return P
+
+print(primos(10))
