@@ -98,7 +98,7 @@ print(particao([8, 7, 8, 7, 10, 6, 10, 7, 9, 10]))
 '''
 A funcao primos(n) enumera os primos 'n' numeros primos. Escolha em cada espaço a opção que faz a funcao funcionar correctamente.
 '''
-
+'''
 def primos(n):
     P = list()
     k = 2
@@ -114,3 +114,33 @@ def primos(n):
     return P
 
 print(primos(10))
+'''
+
+'''
+number = int(input("\n"))
+
+if number > 0 and number % 2 == 0:
+    print("positivo e par\n")
+elif number > 0 and number % 2 != 0:
+    print("positivo e impar\n")
+elif number < 0:
+    print("negativo\n")
+elif number == 0:
+    print("nulo")
+    
+'''
+import turtle
+t = turtle.Turtle()
+
+t.penup()
+t.goto(-100,50)
+t.pendown()
+t.setheading(20)
+t.forward(200)
+t.right(120)
+t.forward(100)
+t.right(140)
+t.forward(200)
+
+
+turtle.done()
